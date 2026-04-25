@@ -1,0 +1,120 @@
+﻿Downloading [model.pt]:  22%|###2           | 187M/859M [00:37<01:55, 6.12MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  22%|###2           | 188M/859M [00:37<01:54, 6.12MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  22%|###3           | 189M/859M [00:38<01:53, 6.20MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  22%|###3           | 190M/859M [00:38<01:56, 6.01MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  22%|###3           | 191M/859M [00:38<01:53, 6.15MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  22%|###3           | 192M/859M [00:38<01:52, 6.19MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  22%|###3           | 193M/859M [00:38<01:51, 6.27MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  23%|###3           | 194M/859M [00:38<01:53, 6.12MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  23%|###4           | 195M/859M [00:39<01:51, 6.26MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  23%|###4           | 196M/859M [00:39<01:54, 6.05MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  23%|###4           | 197M/859M [00:39<01:57, 5.93MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  23%|###4           | 198M/859M [00:39<01:59, 5.79MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  23%|###4           | 199M/859M [00:39<02:13, 5.17MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  23%|###4           | 200M/859M [00:40<02:07, 5.41MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  23%|###5           | 201M/859M [00:40<02:02, 5.64MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  24%|###5           | 202M/859M [00:40<01:56, 5.89MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  24%|###5           | 203M/859M [00:40<01:55, 5.96MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  24%|###5           | 204M/859M [00:40<01:58, 5.81MB/s]

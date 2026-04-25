@@ -1,0 +1,135 @@
+﻿Collecting fastapi
+  Using cached fastapi-0.135.2-py3-none-any.whl.metadata (28 kB)
+Collecting starlette>=0.46.0 (from fastapi)
+  Using cached starlette-1.0.0-py3-none-any.whl.metadata (6.3 kB)
+Collecting pydantic>=2.9.0 (from fastapi)
+  Using cached pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi)
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting typing-inspection>=0.4.2 (from fastapi)
+  Using cached typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi)
+  Using cached annotated_doc-0.0.4-py3-none-any.whl.metadata (6.6 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi)
+  Using cached annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.41.5 (from pydantic>=2.9.0->fastapi)
+  Using cached pydantic_core-2.41.5.tar.gz (460 kB)
+  Installing build dependencies: started
+  Installing build dependencies: still running...
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: still running...
+  Installing backend dependencies: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  pip subprocess to install backend dependencies did not run successfully.
+  exit code: 2
+  
+  [93 lines of output]
+  --- Logging error ---
+  Traceback (most recent call last):
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\index_command.py", line 44, in _create_truststore_ssl_context
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\truststore\__init__.py", line 31, in <module>
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\truststore\_api.py", line 18, in <module>
+  ModuleNotFoundError: No module named 'pip._vendor.truststore._windows'
+  
+  During handling of the above exception, another exception occurred:
+  
+  Traceback (most recent call last):
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\utils\logging.py", line 198, in emit
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 1697, in print
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 870, in __exit__
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 826, in _exit_buffer
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 2038, in _check_buffer
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 2068, in _write_buffer
+  ModuleNotFoundError: No module named 'pip._vendor.rich._windows_renderer'
+  Call stack:
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\__pip-runner__.py", line 50, in <module>
+    File "<frozen runpy>", line 226, in run_module
+    File "<frozen runpy>", line 98, in _run_module_code
+    File "<frozen runpy>", line 88, in _run_code
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\__main__.py", line 24, in <module>
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\main.py", line 80, in main
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 159, in main
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 238, in _main
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 107, in _run_wrapper
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 98, in _inner_run
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\req_command.py", line 71, in wrapper
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\commands\install.py", line 339, in run
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\index_command.py", line 80, in get_default_session
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\index_command.py", line 99, in _build_session
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\index_command.py", line 46, in _create_truststore_ssl_context
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1532, in warning
+      self._log(WARNING, msg, args, **kwargs)
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1665, in _log
+      self.handle(record)
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1681, in handle
+      self.callHandlers(record)
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1737, in callHandlers
+      hdlr.handle(record)
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1027, in handle
+      self.emit(record)
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\utils\logging.py", line 200, in emit
+  Message: "Disabling truststore because platform isn't supported"
+  Arguments: ()
+  --- Logging error ---
+  Traceback (most recent call last):
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 107, in _run_wrapper
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 98, in _inner_run
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\req_command.py", line 71, in wrapper
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\commands\install.py", line 339, in run
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\index_command.py", line 80, in get_default_session
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\index_command.py", line 103, in _build_session
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\network\session.py", line 350, in __init__
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\network\session.py", line 175, in user_agent
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\metadata\__init__.py", line 112, in get_default_environment
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\metadata\__init__.py", line 94, in select_backend
+  ImportError: cannot import name 'importlib' from 'pip._internal.metadata' (D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\metadata\__init__.py)
+  
+  During handling of the above exception, another exception occurred:
+  
+  Traceback (most recent call last):
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\utils\logging.py", line 198, in emit
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 1697, in print
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 870, in __exit__
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 826, in _exit_buffer
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 2038, in _check_buffer
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\rich\console.py", line 2068, in _write_buffer
+  ModuleNotFoundError: No module named 'pip._vendor.rich._windows_renderer'
+  Call stack:
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\__pip-runner__.py", line 50, in <module>
+    File "<frozen runpy>", line 226, in run_module
+    File "<frozen runpy>", line 98, in _run_module_code
+    File "<frozen runpy>", line 88, in _run_code
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\__main__.py", line 24, in <module>
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\main.py", line 80, in main
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 159, in main
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 238, in _main
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\cli\base_command.py", line 148, in _run_wrapper
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1567, in critical
+      self._log(CRITICAL, msg, args, **kwargs)
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1665, in _log
+      self.handle(record)
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1681, in handle
+      self.callHandlers(record)
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1737, in callHandlers
+      hdlr.handle(record)
+    File "C:\Program Files\Python313\Lib\logging\__init__.py", line 1027, in handle
+      self.emit(record)
+    File "D:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_internal\utils\logging.py", line 200, in emit
+  Message: 'Exception:'
+  Arguments: ()
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+WARNING: Ignoring invalid distribution ~ip (D:\my-neuro-6.1.6\.venv\Lib\site-packages)
+error: subprocess-exited-with-error
+System.Management.Automation.RemoteException
+pip subprocess to install backend dependencies did not run successfully.
+exit code: 2
+System.Management.Automation.RemoteException
+See above for output.
+System.Management.Automation.RemoteException
+note: This error originates from a subprocess, and is likely not a problem with pip.

@@ -1,0 +1,9 @@
+﻿.\.venv\Scripts\python.exe : D:\my-neuro-6.1.6\.venv\Scripts\python.exe: No mod
+ule named pip
+所在位置 行:1 字符: 1
++ .\.venv\Scripts\python.exe -m pip --version > venv_pip_version_after_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\my-neuro-6.1...odule named pip 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,7 @@
+﻿
+FullName                                                           Length
+--------                                                           ------
+D:\my-neuro-6.1.6\full-hub\rag-hub\._____temp\pytorch_model.bin 950009856
+D:\my-neuro-6.1.6\full-hub\rag-hub\pytorch_model.bin            557842432
+
+

@@ -1,0 +1,17 @@
+﻿[
+    {
+        "service":  "ASR",
+        "ok":  true,
+        "detail":  "{\"is_running\":false,\"active_connections\":0}"
+    },
+    {
+        "service":  "BERT",
+        "ok":  true,
+        "detail":  "{\"text\":\"????\",\"Vision\":\"å¦\",\"core memory\":\"å¦\"}"
+    },
+    {
+        "service":  "RAG",
+        "ok":  true,
+        "detail":  "{\"status\":\"healthy\",\"model_loaded\":true,\"knowledge_base_loaded\":true}"
+    }
+]

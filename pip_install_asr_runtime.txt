@@ -1,0 +1,242 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting funasr
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/57/89/61c09967f0f4f091402367215000c3c060bfeaadbbdc9aca42856d299c95/funasr-1.3.1-py3-none-any.whl (811 kB)
+Collecting modelscope
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0c/ca/52378c0ae37a77afd1bd48ad2d01a1638ae1192be7bfad31da3359306df9/modelscope-1.35.3-py3-none-any.whl (6.1 MB)
+Collecting onnxruntime
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/05/fb/a592736d968c2f58e12de4d52088dda8e0e724b26ad5c0487263adb45875/onnxruntime-1.24.4-cp313-cp313-win_amd64.whl (12.6 MB)
+Collecting numpy
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/57/fb/48649b4971cde70d817cf97a2a2fdc0b4d8308569f1dd2f2611959d2e0cf/numpy-2.4.4-cp313-cp313-win_amd64.whl (12.3 MB)
+Collecting websockets
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/6b/ae/90366304d7c2ce80f9b826096a9e9048b4bb760e44d3b873bb272cba696b/websockets-16.0-cp313-cp313-win_amd64.whl (178 kB)
+Collecting scipy>=1.4.1 (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/35/e5/d6d0e51fc888f692a35134336866341c08655d92614f492c6860dc45bb2c/scipy-1.17.1-cp313-cp313-win_amd64.whl (36.5 MB)
+Collecting librosa (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b5/ba/c63c5786dfee4c3417094c4b00966e61e4a63efecee22cb7b4c0387dda83/librosa-0.11.0-py3-none-any.whl (260 kB)
+Collecting jamo (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ac/cc/49812faae67f9a24be6ddaf58a2cf7e8c3cbfcf5b762d9414f7103d2ea2c/jamo-0.4.1-py3-none-any.whl (9.5 kB)
+Collecting PyYAML>=5.1.2 (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/97/c9/39d5b874e8b28845e4ec2202b5da735d0199dbe5b8fb85f91398814a9a46/pyyaml-6.0.3-cp313-cp313-win_amd64.whl (154 kB)
+Collecting soundfile>=0.12.1 (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/14/e9/6b761de83277f2f02ded7e7ea6f07828ec78e4b229b80e4ca55dd205b9dc/soundfile-0.13.1-py2.py3-none-win_amd64.whl (1.0 MB)
+Collecting kaldiio>=2.17.0 (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ae/e3/6c3b42233225f398f7a72988b524f654ae818cca0d441db847a2761203e9/kaldiio-2.18.1-py3-none-any.whl (29 kB)
+Collecting torch-complex (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f4/c5/9b4d756a7ada951e9b17dcc636f98ed1073c737ae809b150ef408afb6298/torch_complex-0.4.4-py3-none-any.whl (9.1 kB)
+Collecting sentencepiece (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/dd/e9/932b9eae6fd7019548321eee1ab8d5e3b3d1294df9d9a0c9ac517c7b636d/sentencepiece-0.2.1-cp313-cp313-win_amd64.whl (1.1 MB)
+Collecting jieba (from funasr)
+  Using cached jieba-0.42.1-py3-none-any.whl
+Collecting pytorch-wpe (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/23/de/c47967a11bfe68cb28d2f19e55c7027993c3721eba79813db65d245e4ced/pytorch_wpe-0.0.1-py3-none-any.whl (8.1 kB)
+Collecting editdistance>=0.5.2 (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/d5/18/9f4f975ca87a390832b1c22478f3702fcdf739f83211e24d054b7551270d/editdistance-0.8.1.tar.gz (50 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting oss2 (from funasr)
+  Using cached oss2-2.19.1-py3-none-any.whl
+Collecting tqdm (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/16/e1/3079a9ff9b8e11b846c6ac5c8b5bfb7ff225eee721825310c91b3b50304f/tqdm-4.67.3-py3-none-any.whl (78 kB)
+Collecting umap-learn (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/43/d2/fcf7192dd1cd8c090b6cfd53fa223c4fb2887a17c47e06bc356d44f40dfb/umap_learn-0.5.11-py3-none-any.whl (90 kB)
+Collecting jaconv (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/3b/da/9657d637bcacdbaf6a914ce504000da5639f9d945f8d3552a940f021d6c0/jaconv-0.5.0-py3-none-any.whl (16 kB)
+Collecting hydra-core>=1.3.2 (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c6/50/e0edd38dcd63fb26a8547f13d28f7a008bc4a3fd4eb4ff030673f22ad41a/hydra_core-1.3.2-py3-none-any.whl (154 kB)
+Collecting tensorboardX (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e0/1d/b5d63f1a6b824282b57f7b581810d20b7a28ca951f2d5b59f1eb0782c12b/tensorboardx-2.6.4-py3-none-any.whl (87 kB)
+Collecting requests (from funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/d7/8e/7540e8a2036f79a125c1d2ebadf69ed7901608859186c856fa0388ef4197/requests-2.33.1-py3-none-any.whl (64 kB)
+Collecting filelock (from modelscope)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a4/a5/842ae8f0c08b61d6484b52f99a03510a3a72d23141942d216ebe81fefbce/filelock-3.25.2-py3-none-any.whl (26 kB)
+Collecting packaging (from modelscope)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b7/b9/c538f279a4e237a006a2c98387d081e9eb060d203d8ed34467cc0f0b9b53/packaging-26.0-py3-none-any.whl (74 kB)
+Collecting setuptools (from modelscope)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/9d/76/f789f7a86709c6b087c5a2f52f911838cad707cc613162401badc665acfe/setuptools-82.0.1-py3-none-any.whl (1.0 MB)
+Collecting urllib3>=1.26 (from modelscope)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/39/08/aaaad47bc4e9dc8c725e68f9d04865dbcb2052843ff09c97b08904852d84/urllib3-2.6.3-py3-none-any.whl (131 kB)
+Collecting flatbuffers (from onnxruntime)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e8/2d/d2a548598be01649e2d46231d151a6c56d10b964d94043a335ae56ea2d92/flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Collecting protobuf (from onnxruntime)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4d/87/cb5e585192a22b8bd457df5a2c16a75ea0db9674c3a0a39fc9347d84e075/protobuf-7.34.1-cp310-abi3-win_amd64.whl (437 kB)
+Collecting sympy (from onnxruntime)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Collecting omegaconf<2.4,>=2.2 (from hydra-core>=1.3.2->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e3/94/1843518e420fa3ed6919835845df698c7e27e183cb997394e4a670973a65/omegaconf-2.3.0-py3-none-any.whl (79 kB)
+Collecting antlr4-python3-runtime==4.9.* (from hydra-core>=1.3.2->funasr)
+  Using cached antlr4_python3_runtime-4.9.3-py3-none-any.whl
+Collecting charset_normalizer<4,>=2 (from requests->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a1/5c/724b6b363603e419829f561c854b87ed7c7e31231a7908708ac086cdf3e2/charset_normalizer-3.4.6-cp313-cp313-win_amd64.whl (154 kB)
+Requirement already satisfied: idna<4,>=2.5 in .\.venv\Lib\site-packages (from requests->funasr) (3.11)
+Collecting certifi>=2023.5.7 (from requests->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/9a/3c/c17fb3ca2d9c3acff52e30b309f538586f9f5b9c9cf454f3845fc9af4881/certifi-2026.2.25-py3-none-any.whl (153 kB)
+Collecting cffi>=1.0 (from soundfile>=0.12.1->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/37/18/6519e1ee6f5a1e579e04b9ddb6f1676c17368a7aba48299c3759bbc3c8b3/cffi-2.0.0-cp313-cp313-win_amd64.whl (183 kB)
+Collecting pycparser (from cffi>=1.0->soundfile>=0.12.1->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0c/c3/44f3fbbfa403ea2a7c779186dc20772604442dde72947e7d01069cbe98e3/pycparser-3.0-py3-none-any.whl (48 kB)
+Requirement already satisfied: colorama in .\.venv\Lib\site-packages (from tqdm->funasr) (0.4.6)
+Collecting audioread>=2.1.9 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7e/16/fbe8e1e185a45042f7cd3a282def5bb8d95bb69ab9e9ef6a5368aa17e426/audioread-3.1.0-py3-none-any.whl (23 kB)
+Collecting numba>=0.51.0 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/96/0e/267f9a36fb282c104a971d7eecb685b411c47dce2a740fe69cf5fc2945d9/numba-0.65.0-cp313-cp313-win_amd64.whl (2.7 MB)
+Collecting scikit-learn>=1.1.0 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1c/f9/9b7563caf3ec8873e17a31401858efab6b39a882daf6c1bfa88879c0aa11/scikit_learn-1.8.0-cp313-cp313-win_amd64.whl (8.0 MB)
+Collecting joblib>=1.0 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7b/91/984aca2ec129e2757d1e4e3c81c3fcda9d0f85b74670a094cc443d9ee949/joblib-1.5.3-py3-none-any.whl (309 kB)
+Collecting decorator>=4.3.0 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4e/8c/f3147f5c4b73e7550fe5f9352eaa956ae838d5c51eb58e7a25b9f3e2643b/decorator-5.2.1-py3-none-any.whl (9.2 kB)
+Collecting pooch>=1.1 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2a/2d/d4bf65e47cea8ff2c794a600c4fd1273a7902f268757c531e0ee9f18aa58/pooch-1.9.0-py3-none-any.whl (67 kB)
+Collecting soxr>=0.3.2 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ce/04/530252227f4d0721a5524a936336485dfb429bb206a66baf8e470384f4a2/soxr-1.0.0-cp312-abi3-win_amd64.whl (172 kB)
+Requirement already satisfied: typing_extensions>=4.1.1 in .\.venv\Lib\site-packages (from librosa->funasr) (4.15.0)
+Collecting lazy_loader>=0.1 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/8a/a1/8d812e53a5da1687abb10445275d41a8b13adb781bbf7196ddbcf8d88505/lazy_loader-0.5-py3-none-any.whl (8.0 kB)
+Collecting msgpack>=1.0 (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/74/07/1ed8277f8653c40ebc65985180b007879f6a836c525b3885dcc6448ae6cb/msgpack-1.1.2-cp313-cp313-win_amd64.whl (72 kB)
+Collecting standard-aifc (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c3/52/5fbb203394cc852334d1575cc020f6bcec768d2265355984dfd361968f36/standard_aifc-3.13.0-py3-none-any.whl (10 kB)
+Collecting standard-sunau (from librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/34/ae/e3707f6c1bc6f7aa0df600ba8075bfb8a19252140cd595335be60e25f9ee/standard_sunau-3.13.0-py3-none-any.whl (7.4 kB)
+Collecting llvmlite<0.48,>=0.47.0dev0 (from numba>=0.51.0->librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/46/9f/4898b44e4042c60fafcb1162dfb7014f6f15b1ec19bf29cfea6bf26df90d/llvmlite-0.47.0-cp313-cp313-win_amd64.whl (38.1 MB)
+Collecting platformdirs>=2.5.0 (from pooch>=1.1->librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/63/d7/97f7e3a6abb67d8080dd406fd4df842c2be0efaf712d1c899c32a075027c/platformdirs-4.9.4-py3-none-any.whl (21 kB)
+Collecting threadpoolctl>=3.2.0 (from scikit-learn>=1.1.0->librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+Collecting crcmod>=1.7 (from oss2->funasr)
+  Using cached crcmod-1.7-py3-none-any.whl
+Collecting pycryptodome>=3.4.7 (from oss2->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/54/2f/e97a1b8294db0daaa87012c24a7bb714147c7ade7656973fd6c736b484ff/pycryptodome-3.23.0-cp37-abi3-win_amd64.whl (1.8 MB)
+Collecting aliyun-python-sdk-kms>=2.4.1 (from oss2->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/11/5c/0132193d7da2c735669a1ed103b142fd63c9455984d48c5a88a1a516efaa/aliyun_python_sdk_kms-2.16.5-py2.py3-none-any.whl (99 kB)
+Collecting aliyun-python-sdk-core>=2.13.12 (from oss2->funasr)
+  Using cached aliyun_python_sdk_core-2.16.0-py3-none-any.whl
+Collecting six (from oss2->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting jmespath<1.0.0,>=0.9.3 (from aliyun-python-sdk-core>=2.13.12->oss2->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/07/cb/5f001272b6faeb23c1c9e0acc04d48eaaf5c862c17709d20e3469c6e0139/jmespath-0.10.0-py2.py3-none-any.whl (24 kB)
+Collecting cryptography>=3.0.0 (from aliyun-python-sdk-core>=2.13.12->oss2->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c3/f8/c9bcbf0d3e6ad288b9d9aa0b1dee04b063d19e8c4f871855a03ab3a297ab/cryptography-46.0.6-cp311-abi3-win_amd64.whl (3.5 MB)
+Collecting standard-chunk (from standard-aifc->librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7a/90/a5c1084d87767d787a6caba615aa50dc587229646308d9420c960cb5e4c0/standard_chunk-3.13.0-py3-none-any.whl (4.9 kB)
+Collecting audioop-lts (from standard-aifc->librosa->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/34/a5/9d78fdb5b844a83da8a71226c7bdae7cc638861085fff7a1d707cb4823fa/audioop_lts-0.2.2-cp313-abi3-win_amd64.whl (30 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->onnxruntime)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl (536 kB)
+Collecting pynndescent>=0.5 (from umap-learn->funasr)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b2/e6/94145d714402fd5ade00b5661f2d0ab981219e07f7db9bfa16786cdb9c04/pynndescent-0.6.0-py3-none-any.whl (73 kB)
+Building wheels for collected packages: editdistance
+  Building wheel for editdistance (pyproject.toml): started
+  Building wheel for editdistance (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Building wheel for editdistance (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [89 lines of output]
+  Compiling src/editdistance/bycython.pyx because it changed.
+  [1/1] Cythonizing src/editdistance/bycython.pyx
+  C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\normal\Lib\site-packages\setuptools\config\_apply_pyprojecttoml.py:82: SetuptoolsDeprecationWarning: `project.license` as a TOML table is deprecated
+  !!
+  
+          ********************************************************************************
+          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+  
+          By 2027-Feb-18, you need to update your project and remove deprecated calls
+          or your builds will no longer be supported.
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    corresp(dist, value, root_dir)
+  running build
+  running build_py
+  creating C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  copying src\editdistance\__init__.py -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  running egg_info
+  creating src\editdistance.egg-info
+  writing src\editdistance.egg-info\PKG-INFO
+  writing dependency_links to src\editdistance.egg-info\dependency_links.txt
+  writing top-level names to src\editdistance.egg-info\top_level.txt
+  writing manifest file 'src\editdistance.egg-info\SOURCES.txt'
+  reading manifest file 'src\editdistance.egg-info\SOURCES.txt'
+  adding license file 'LICENSE'
+  writing manifest file 'src\editdistance.egg-info\SOURCES.txt'
+  copying src\editdistance\__init__.pxd -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  copying src\editdistance\_editdistance.cpp -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  copying src\editdistance\_editdistance.h -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  copying src\editdistance\bycython.cpp -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  copying src\editdistance\bycython.pxd -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  copying src\editdistance\bycython.pyx -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  copying src\editdistance\def.h -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  copying src\editdistance\__init__.py -> C:\Users\LENOVO\AppData\Local\Temp\pdm-build-vq_wyp35\lib.win-amd64-cpython-313\editdistance
+  running build_ext
+  building 'editdistance.bycython' extension
+  error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+  Traceback (most recent call last):
+    File "C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\overlay\Lib\site-packages\pdm\backend\hooks\setuptools.py", line 90, in _build_lib
+      subprocess.check_call(build_args)
+      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+    File "C:\Program Files\Python313\Lib\subprocess.py", line 419, in check_call
+      raise CalledProcessError(retcode, cmd)
+  subprocess.CalledProcessError: Command '['d:\\my-neuro-6.1.6\\.venv\\Scripts\\python.exe', 'C:\\Users\\LENOVO\\AppData\\Local\\Temp\\pip-install-5v017ccr\\editdistance_3d38b433260b4cc89b92b4bb37421112\\setup.py', 'build', '-b', 'C:\\Users\\LENOVO\\AppData\\Local\\Temp\\pdm-build-vq_wyp35']' returned non-zero exit status 1.
+  
+  During handling of the above exception, another exception occurred:
+  
+  Traceback (most recent call last):
+    File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 280, in build_wheel
+      return _build_backend().build_wheel(
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+          wheel_directory, config_settings, metadata_directory
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      )
+      ^
+    File "C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\overlay\Lib\site-packages\pdm\backend\__init__.py", line 55, in build_wheel
+      return builder.build(
+             ~~~~~~~~~~~~~^
+          wheel_directory, metadata_directory=metadata_directory
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      ).name
+      ^
+    File "C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\overlay\Lib\site-packages\pdm\backend\base.py", line 227, in build
+      files = sorted(self.get_files(context))
+    File "C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\overlay\Lib\site-packages\pdm\backend\wheel.py", line 122, in get_files
+      yield from super().get_files(context)
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\overlay\Lib\site-packages\pdm\backend\base.py", line 200, in get_files
+      self.call_hook("pdm_build_update_files", context, files)
+      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\overlay\Lib\site-packages\pdm\backend\base.py", line 151, in call_hook
+      getattr(hook, hook_name)(context, *args, **kwargs)
+      ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\overlay\Lib\site-packages\pdm\backend\hooks\setuptools.py", line 82, in pdm_build_update_files
+      self._build_lib(context)
+      ~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\LENOVO\AppData\Local\Temp\pip-build-env-y7eqtm41\overlay\Lib\site-packages\pdm\backend\hooks\setuptools.py", line 92, in _build_lib
+      raise BuildError(f"Error occurs when running {build_args}:\n{e}")
+  pdm.backend.exceptions.BuildError: Error occurs when running ['d:\\my-neuro-6.1.6\\.venv\\Scripts\\python.exe', 'C:\\Users\\LENOVO\\AppData\\Local\\Temp\\pip-install-5v017ccr\\editdistance_3d38b433260b4cc89b92b4bb37421112\\setup.py', 'build', '-b', 'C:\\Users\\LENOVO\\AppData\\Local\\Temp\\pdm-build-vq_wyp35']:
+  Command '['d:\\my-neuro-6.1.6\\.venv\\Scripts\\python.exe', 'C:\\Users\\LENOVO\\AppData\\Local\\Temp\\pip-install-5v017ccr\\editdistance_3d38b433260b4cc89b92b4bb37421112\\setup.py', 'build', '-b', 'C:\\Users\\LENOVO\\AppData\\Local\\Temp\\pdm-build-vq_wyp35']' returned non-zero exit status 1.
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for editdistance
+Failed to build editdistance
+error: failed-wheel-build-for-install
+
+Failed to build installable wheels for some pyproject.toml based projects
+
+editdistance

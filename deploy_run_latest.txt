@@ -1,0 +1,464 @@
+========================================
+My-Neuro local deployment
+========================================
+[OK] using existing .venv
+[1/3] upgrade pip
+Requirement already satisfied: pip in d:\my-neuro-6.1.6\.venv\lib\site-packages (24.0)
+Collecting pip
+  Using cached pip-26.0.1-py3-none-any.whl.metadata (4.7 kB)
+Using cached pip-26.0.1-py3-none-any.whl (1.8 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 24.0
+    Uninstalling pip-24.0:
+      Successfully uninstalled pip-24.0
+Successfully installed pip-26.0.1
+[2/3] install python requirements
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting fastapi (from -r requirements.txt (line 3))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/8f/ea/18f6d0457f9efb2fc6fa594857f92810cadb03024975726db6546b3d6fcf/fastapi-0.135.2-py3-none-any.whl (117 kB)
+Collecting uvicorn (from -r requirements.txt (line 4))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0a/89/f8827ccff89c1586027a105e5630ff6139a64da2515e24dafe860bd9ae4d/uvicorn-0.42.0-py3-none-any.whl (68 kB)
+Collecting python-multipart (from -r requirements.txt (line 5))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1b/d0/397f9626e711ff749a95d96b7af99b9c566a9bb5129b8e4c10fc4d100304/python_multipart-0.0.22-py3-none-any.whl (24 kB)
+Collecting numpy (from -r requirements.txt (line 8))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/bd/63/05d193dbb4b5eec1eca73822d80da98b511f8328ad4ae3ca4caf0f4db91d/numpy-2.4.4-cp311-cp311-win_amd64.whl (12.6 MB)
+     ---------------------------------------- 12.6/12.6 MB 5.0 MB/s  0:00:02
+Collecting funasr>=0.9.6 (from -r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/57/89/61c09967f0f4f091402367215000c3c060bfeaadbbdc9aca42856d299c95/funasr-1.3.1-py3-none-any.whl (811 kB)
+Collecting websockets (from -r requirements.txt (line 10))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/54/67/eaff76b3dbaf18dcddabc3b8c1dba50b483761cccff67793897945b37408/websockets-16.0-cp311-cp311-win_amd64.whl (178 kB)
+Collecting modelscope (from -r requirements.txt (line 11))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0c/ca/52378c0ae37a77afd1bd48ad2d01a1638ae1192be7bfad31da3359306df9/modelscope-1.35.3-py3-none-any.whl (6.1 MB)
+Collecting onnxruntime (from -r requirements.txt (line 12))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/dd/59/8febe015f391aa1757fa5ba82c759ea4b6c14ef970132efb5e316665ba61/onnxruntime-1.24.4-cp311-cp311-win_amd64.whl (12.6 MB)
+     ---------------------------------------- 12.6/12.6 MB 5.3 MB/s  0:00:02
+Collecting datasets (from -r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b0/e5/247d094108e42ac26363ab8dc57f168840cf7c05774b40ffeb0d78868fcc/datasets-4.8.4-py3-none-any.whl (526 kB)
+Collecting peft (from -r requirements.txt (line 14))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b3/14/b4e3f574acf349ae6f61f9c000a77f97a3b315b4bb6ad03791e79ae4a568/peft-0.18.1-py3-none-any.whl (556 kB)
+Collecting py7zr (from -r requirements.txt (line 15))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f0/9c/762284710ead9076eeecd55fb60509c19cd1f4bea811df5f3603725b44cb/py7zr-1.1.0-py3-none-any.whl (71 kB)
+Collecting openai (from -r requirements.txt (line 18))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2a/9e/5bfa2270f902d5b92ab7d41ce0475b8630572e71e349b2a4996d14bdda93/openai-2.30.0-py3-none-any.whl (1.1 MB)
+Collecting pillow (from -r requirements.txt (line 19))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/31/03/bef822e4f2d8f9d7448c133d0a18185d3cce3e70472774fffefe8b0ed562/pillow-12.1.1-cp311-cp311-win_amd64.whl (7.0 MB)
+     ---------------------------------------- 7.0/7.0 MB 5.9 MB/s  0:00:01
+Collecting pyautogui (from -r requirements.txt (line 20))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/65/ff/cdae0a8c2118a0de74b6cf4cbcdcaf8fd25857e6c3f205ce4b1794b27814/PyAutoGUI-0.9.54.tar.gz (61 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting sentence-transformers (from -r requirements.txt (line 23))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e2/9c/2fa7224058cad8df68d84bafee21716f30892cecc7ad1ad73bde61d23754/sentence_transformers-5.3.0-py3-none-any.whl (512 kB)
+Collecting watchdog (from -r requirements.txt (line 24))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/db/d9/c495884c6e548fce18a8f40568ff120bc3a4b7b99813081c8ac0c936fa64/watchdog-6.0.0-py3-none-win_amd64.whl (79 kB)
+Collecting PyQt5 (from -r requirements.txt (line 27))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/56/d5/68eb9f3d19ce65df01b6c7b7a577ad3bbc9ab3a5dd3491a4756e71838ec9/PyQt5-5.15.11-cp38-abi3-win_amd64.whl (6.9 MB)
+Collecting requests (from -r requirements.txt (line 28))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/d7/8e/7540e8a2036f79a125c1d2ebadf69ed7901608859186c856fa0388ef4197/requests-2.33.1-py3-none-any.whl (64 kB)
+Collecting pyinstaller (from -r requirements.txt (line 29))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/9c/d3/6d5e62b8270e2b53a6065e281b3a7785079b00e9019c8019952828dd1669/pyinstaller-6.19.0-py3-none-win_amd64.whl (1.4 MB)
+Collecting streamlit (from -r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e4/91/cb6f13a89e376ef179309d74f37a70ea0041d5e4b5ba5c4836dbf6e020ad/streamlit-1.56.0-py3-none-any.whl (9.1 MB)
+Collecting aiohttp (from -r requirements.txt (line 33))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/c0/43/8c7163a596dab4f8be12c190cf467a1e07e4734cf90eebb39f7f5d53fc6a/aiohttp-3.13.5-cp311-cp311-win_amd64.whl (462 kB)
+Collecting pydantic>=2.0.0 (from -r requirements.txt (line 34))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/5a/87/b70ad306ebb6f9b585f114d0ac2137d792b48be34d732d60e597c2f8465a/pydantic-2.12.5-py3-none-any.whl (463 kB)
+Collecting starlette>=0.46.0 (from fastapi->-r requirements.txt (line 3))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0b/c9/584bc9651441b4ba60cc4d557d8a547b5aff901af35bda3a4ee30c819b82/starlette-1.0.0-py3-none-any.whl (72 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi->-r requirements.txt (line 3))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/18/67/36e9267722cc04a6b9f15c7f3441c2363321a3ea07da7ae0c0707beb2a9c/typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Collecting typing-inspection>=0.4.2 (from fastapi->-r requirements.txt (line 3))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/dc/9b/47798a6c91d8bdb567fe2698fe81e0c6b7cb7ef4d13da4114b41d239f65d/typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi->-r requirements.txt (line 3))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1e/d3/26bf1008eb3d2daa8ef4cacc7f3bfdc11818d111f7e2d0201bc6e3b49d45/annotated_doc-0.0.4-py3-none-any.whl (5.3 kB)
+Collecting click>=7.0 (from uvicorn->-r requirements.txt (line 4))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/98/78/01c019cdb5d6498122777c1a43056ebb3ebfeef2076d9d026bfe15583b2b/click-8.3.1-py3-none-any.whl (108 kB)
+Collecting h11>=0.8 (from uvicorn->-r requirements.txt (line 4))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl (37 kB)
+Collecting scipy>=1.4.1 (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/95/da/0d1df507cf574b3f224ccc3d45244c9a1d732c81dcb26b1e8a766ae271a8/scipy-1.17.1-cp311-cp311-win_amd64.whl (36.6 MB)
+     ---------------------------------------- 36.6/36.6 MB 5.3 MB/s  0:00:06
+Collecting librosa (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b5/ba/c63c5786dfee4c3417094c4b00966e61e4a63efecee22cb7b4c0387dda83/librosa-0.11.0-py3-none-any.whl (260 kB)
+Collecting jamo (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ac/cc/49812faae67f9a24be6ddaf58a2cf7e8c3cbfcf5b762d9414f7103d2ea2c/jamo-0.4.1-py3-none-any.whl (9.5 kB)
+Collecting PyYAML>=5.1.2 (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/da/e3/ea007450a105ae919a72393cb06f122f288ef60bba2dc64b26e2646fa315/pyyaml-6.0.3-cp311-cp311-win_amd64.whl (158 kB)
+Collecting soundfile>=0.12.1 (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/14/e9/6b761de83277f2f02ded7e7ea6f07828ec78e4b229b80e4ca55dd205b9dc/soundfile-0.13.1-py2.py3-none-win_amd64.whl (1.0 MB)
+Collecting kaldiio>=2.17.0 (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ae/e3/6c3b42233225f398f7a72988b524f654ae818cca0d441db847a2761203e9/kaldiio-2.18.1-py3-none-any.whl (29 kB)
+Collecting torch-complex (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f4/c5/9b4d756a7ada951e9b17dcc636f98ed1073c737ae809b150ef408afb6298/torch_complex-0.4.4-py3-none-any.whl (9.1 kB)
+Collecting sentencepiece (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/32/b8/f709977f5fda195ae1ea24f24e7c581163b6f142b1005bc3d0bbfe4d7082/sentencepiece-0.2.1-cp311-cp311-win_amd64.whl (1.1 MB)
+     ---------------------------------------- 1.1/1.1 MB 3.0 MB/s  0:00:00
+Collecting jieba (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/c6/cb/18eeb235f833b726522d7ebed54f2278ce28ba9438e3135ab0278d9792a2/jieba-0.42.1.tar.gz (19.2 MB)
+     ---------------------------------------- 19.2/19.2 MB 5.4 MB/s  0:00:03
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pytorch-wpe (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/23/de/c47967a11bfe68cb28d2f19e55c7027993c3721eba79813db65d245e4ced/pytorch_wpe-0.0.1-py3-none-any.whl (8.1 kB)
+Collecting editdistance>=0.5.2 (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/52/a1/778af8590b8b12f03f62eacc3c8744407ade9e3d69be6dabe38d0afbf2dd/editdistance-0.8.1-cp311-cp311-win_amd64.whl (79 kB)
+Collecting oss2 (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/df/b5/f2cb1950dda46ac2284d6c950489fdacd0e743c2d79a347924d3cc44b86f/oss2-2.19.1.tar.gz (298 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting tqdm (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/16/e1/3079a9ff9b8e11b846c6ac5c8b5bfb7ff225eee721825310c91b3b50304f/tqdm-4.67.3-py3-none-any.whl (78 kB)
+Collecting umap-learn (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/43/d2/fcf7192dd1cd8c090b6cfd53fa223c4fb2887a17c47e06bc356d44f40dfb/umap_learn-0.5.11-py3-none-any.whl (90 kB)
+Collecting jaconv (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/3b/da/9657d637bcacdbaf6a914ce504000da5639f9d945f8d3552a940f021d6c0/jaconv-0.5.0-py3-none-any.whl (16 kB)
+Collecting hydra-core>=1.3.2 (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c6/50/e0edd38dcd63fb26a8547f13d28f7a008bc4a3fd4eb4ff030673f22ad41a/hydra_core-1.3.2-py3-none-any.whl (154 kB)
+Collecting tensorboardX (from funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e0/1d/b5d63f1a6b824282b57f7b581810d20b7a28ca951f2d5b59f1eb0782c12b/tensorboardx-2.6.4-py3-none-any.whl (87 kB)
+Collecting filelock (from modelscope->-r requirements.txt (line 11))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a4/a5/842ae8f0c08b61d6484b52f99a03510a3a72d23141942d216ebe81fefbce/filelock-3.25.2-py3-none-any.whl (26 kB)
+Collecting packaging (from modelscope->-r requirements.txt (line 11))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b7/b9/c538f279a4e237a006a2c98387d081e9eb060d203d8ed34467cc0f0b9b53/packaging-26.0-py3-none-any.whl (74 kB)
+Requirement already satisfied: setuptools in .\.venv\Lib\site-packages (from modelscope->-r requirements.txt (line 11)) (65.5.0)
+Collecting urllib3>=1.26 (from modelscope->-r requirements.txt (line 11))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/39/08/aaaad47bc4e9dc8c725e68f9d04865dbcb2052843ff09c97b08904852d84/urllib3-2.6.3-py3-none-any.whl (131 kB)
+Collecting flatbuffers (from onnxruntime->-r requirements.txt (line 12))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e8/2d/d2a548598be01649e2d46231d151a6c56d10b964d94043a335ae56ea2d92/flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Collecting protobuf (from onnxruntime->-r requirements.txt (line 12))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4d/87/cb5e585192a22b8bd457df5a2c16a75ea0db9674c3a0a39fc9347d84e075/protobuf-7.34.1-cp310-abi3-win_amd64.whl (437 kB)
+Collecting sympy (from onnxruntime->-r requirements.txt (line 12))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Collecting pyarrow>=21.0.0 (from datasets->-r requirements.txt (line 13))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/00/ca/db94101c187f3df742133ac837e93b1f269ebdac49427f8310ee40b6a58f/pyarrow-23.0.1-cp311-cp311-win_amd64.whl (27.5 MB)
+     ---------------------------------------- 27.5/27.5 MB 3.8 MB/s  0:00:07
+Collecting dill<0.4.2,>=0.3.0 (from datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl (120 kB)
+Collecting pandas (from datasets->-r requirements.txt (line 13))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/44/a0/97a6339859d4acb2536efb24feb6708e82f7d33b2ed7e036f2983fcced82/pandas-3.0.2-cp311-cp311-win_amd64.whl (9.9 MB)
+     ---------------------------------------- 9.9/9.9 MB 4.8 MB/s  0:00:02
+Collecting httpx<1.0.0 (from datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl (73 kB)
+Collecting xxhash (from datasets->-r requirements.txt (line 13))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/65/79/9d24d7f53819fe301b231044ea362ce64e86c74f6e8c8e51320de248b3e5/xxhash-3.6.0-cp311-cp311-win_amd64.whl (31 kB)
+Collecting multiprocess<0.70.20 (from datasets->-r requirements.txt (line 13))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/86/c2/dec9722dc3474c164a0b6bcd9a7ed7da542c98af8cabce05374abab35edd/multiprocess-0.70.19-py311-none-any.whl (144 kB)
+Collecting fsspec<=2026.2.0,>=2023.1.0 (from fsspec[http]<=2026.2.0,>=2023.1.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e6/ab/fb21f4c939bb440104cc2b396d3be1d9b7a9fd3c6c2a53d98c45b3d7c954/fsspec-2026.2.0-py3-none-any.whl (202 kB)
+Collecting huggingface-hub<2.0,>=0.25.0 (from datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a9/ae/8a3a16ea4d202cb641b51d2681bdd3d482c1c592d7570b3fa264730829ce/huggingface_hub-1.8.0-py3-none-any.whl (625 kB)
+Collecting anyio (from httpx<1.0.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/da/42/e921fccf5015463e32a3cf6ee7f980a6ed0f395ceeaa45060b61d86486c2/anyio-4.13.0-py3-none-any.whl (114 kB)
+Collecting certifi (from httpx<1.0.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/9a/3c/c17fb3ca2d9c3acff52e30b309f538586f9f5b9c9cf454f3845fc9af4881/certifi-2026.2.25-py3-none-any.whl (153 kB)
+Collecting httpcore==1.* (from httpx<1.0.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl (78 kB)
+Collecting idna (from httpx<1.0.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0e/61/66938bbb5fc52dbdf84594873d5b51fb1f7c7794e9c0f5bd885f30bc507b/idna-3.11-py3-none-any.whl (71 kB)
+Collecting hf-xet<2.0.0,>=1.4.2 (from huggingface-hub<2.0,>=0.25.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/8a/21/75a6c175b4e79662ad8e62f46a40ce341d8d6b206b06b4320d07d55b188c/hf_xet-1.4.3-cp37-abi3-win_amd64.whl (3.7 MB)
+Collecting typer (from huggingface-hub<2.0,>=0.25.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4a/91/48db081e7a63bb37284f9fbcefda7c44c277b18b0e13fbc36ea2335b71e6/typer-0.24.1-py3-none-any.whl (56 kB)
+Collecting psutil (from peft->-r requirements.txt (line 14))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Collecting torch>=1.13.0 (from peft->-r requirements.txt (line 14))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/d1/bd/9912d30b68845256aabbb4a40aeefeef3c3b20db5211ccda653544ada4b6/torch-2.11.0-cp311-cp311-win_amd64.whl (114.5 MB)
+     ---------------------------------------- 114.5/114.5 MB 4.6 MB/s  0:00:24
+Collecting transformers (from peft->-r requirements.txt (line 14))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0b/a0/0a87883e564e364baab32adcacb4bec2e200b28a568423c8cf7fde316461/transformers-5.4.0-py3-none-any.whl (10.1 MB)
+Collecting accelerate>=0.21.0 (from peft->-r requirements.txt (line 14))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7e/46/02ac5e262d4af18054b3e922b2baedbb2a03289ee792162de60a865defc5/accelerate-1.13.0-py3-none-any.whl (383 kB)
+Collecting safetensors (from peft->-r requirements.txt (line 14))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/5d/e6/ec8471c8072382cb91233ba7267fd931219753bb43814cbc71757bfd4dab/safetensors-0.7.0-cp38-abi3-win_amd64.whl (341 kB)
+Collecting texttable (from py7zr->-r requirements.txt (line 15))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/24/99/4772b8e00a136f3e01236de33b0efda31ee7077203ba5967fcc76da94d65/texttable-1.7.0-py2.py3-none-any.whl (10 kB)
+Collecting pycryptodomex>=3.20.0 (from py7zr->-r requirements.txt (line 15))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/69/96/11f36f71a865dd6df03716d33bd07a67e9d20f6b8d39820470b766af323c/pycryptodomex-3.23.0-cp37-abi3-win_amd64.whl (1.8 MB)
+Collecting brotli>=1.2.0 (from py7zr->-r requirements.txt (line 15))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/02/8b/ecb5761b989629a4758c394b9301607a5880de61ee2ee5fe104b87149ebc/brotli-1.2.0-cp311-cp311-win_amd64.whl (369 kB)
+Collecting backports.zstd>=1.0.0 (from py7zr->-r requirements.txt (line 15))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/28/1a/379061e2abf8c3150ad51c1baab9ac723e01cf7538860a6a74c48f8b73ee/backports_zstd-1.3.0-cp311-cp311-win_amd64.whl (313 kB)
+Collecting pyppmd>=1.3.1 (from py7zr->-r requirements.txt (line 15))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b5/d3/5fe05bdccdd7af04461c25a3dc34799f48ad3e9a2bd591aaec9afbc1d10a/pyppmd-1.3.1-cp311-cp311-win_amd64.whl (46 kB)
+Collecting pybcj>=1.0.6 (from py7zr->-r requirements.txt (line 15))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/9c/19/4b756dc90d51492c1c13439b3de5da00137bd068001d4d6293e20686ff60/pybcj-1.0.7-cp311-cp311-win_amd64.whl (24 kB)
+Collecting multivolumefile>=0.2.3 (from py7zr->-r requirements.txt (line 15))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/22/31/ec5f46fd4c83185b806aa9c736e228cb780f13990a9cf4da0beb70025fcc/multivolumefile-0.2.3-py3-none-any.whl (17 kB)
+Collecting inflate64>=1.0.4 (from py7zr->-r requirements.txt (line 15))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/8c/32/be5cac018960157d33d61278377d590d5cc34922222cb0c4dc3284ce6eeb/inflate64-1.0.4-cp311-cp311-win_amd64.whl (35 kB)
+Collecting distro<2,>=1.7.0 (from openai->-r requirements.txt (line 18))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl (20 kB)
+Collecting jiter<1,>=0.10.0 (from openai->-r requirements.txt (line 18))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/cb/16/8e8203ce92f844dfcd3d9d6a5a7322c77077248dbb12da52d23193a839cd/jiter-0.13.0-cp311-cp311-win_amd64.whl (204 kB)
+Collecting sniffio (from openai->-r requirements.txt (line 18))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl (10 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.0.0->-r requirements.txt (line 34))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/78/b6/6307fbef88d9b5ee7421e68d78a9f162e0da4900bc5f5793f6d3d0e34fb8/annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Collecting pydantic-core==2.41.5 (from pydantic>=2.0.0->-r requirements.txt (line 34))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/11/66/f14d1d978ea94d1bc21fc98fcf570f9542fe55bfcc40269d4e1a21c19bf7/pydantic_core-2.41.5-cp311-cp311-win_amd64.whl (2.0 MB)
+     ---------------------------------------- 2.0/2.0 MB 5.6 MB/s  0:00:00
+Collecting pymsgbox (from pyautogui->-r requirements.txt (line 20))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/6f/3e/08c8cac81b2b2f7502746e6b9c8e5b0ec6432cd882c605560fc409aaf087/pymsgbox-2.0.1-py3-none-any.whl (10.0 kB)
+Collecting pytweening>=1.0.4 (from pyautogui->-r requirements.txt (line 20))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/79/0c/c16bc93ac2755bac0066a8ecbd2a2931a1735a6fffd99a2b9681c7e83e90/pytweening-1.2.0.tar.gz (171 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pyscreeze>=0.1.21 (from pyautogui->-r requirements.txt (line 20))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/ee/f0/cb456ac4f1a73723d5b866933b7986f02bacea27516629c00f8e7da94c2d/pyscreeze-1.0.1.tar.gz (27 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pygetwindow>=0.0.5 (from pyautogui->-r requirements.txt (line 20))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/e1/70/c7a4f46dbf06048c6d57d9489b8e0f9c4c3d36b7479f03c5ca97eaa2541d/PyGetWindow-0.0.9.tar.gz (9.7 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting mouseinfo (from pyautogui->-r requirements.txt (line 20))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/28/fa/b2ba8229b9381e8f6381c1dcae6f4159a7f72349e414ed19cfbbd1817173/MouseInfo-0.1.3.tar.gz (10 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting scikit-learn (from sentence-transformers->-r requirements.txt (line 23))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/89/3c/45c352094cfa60050bcbb967b1faf246b22e93cb459f2f907b600f2ceda5/scikit_learn-1.8.0-cp311-cp311-win_amd64.whl (8.1 MB)
+     ---------------------------------------- 8.1/8.1 MB 4.4 MB/s  0:00:02
+Collecting regex>=2025.10.22 (from transformers->peft->-r requirements.txt (line 14))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/62/74/27c3cdb3a3fbbf67f7231b872877416ec817ae84271573d2fd14bf8723d3/regex-2026.3.32-cp311-cp311-win_amd64.whl (278 kB)
+Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers->peft->-r requirements.txt (line 14))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl (2.7 MB)
+Collecting PyQt5-sip<13,>=12.15 (from PyQt5->-r requirements.txt (line 27))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/41/35/39e549ca7f7c9fbb025912a5db7f55f3b9c22d7f9718f41c2e7a17c806e9/pyqt5_sip-12.18.0-cp311-cp311-win_amd64.whl (58 kB)
+Collecting PyQt5-Qt5<5.16.0,>=5.15.2 (from PyQt5->-r requirements.txt (line 27))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/37/97/5d3b222b924fa2ed4c2488925155cd0b03fd5d09ee1cfcf7c553c11c9f66/PyQt5_Qt5-5.15.2-py3-none-win_amd64.whl (50.1 MB)
+Collecting charset_normalizer<4,>=2 (from requests->-r requirements.txt (line 28))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/c6/e3/76f2facfe8eddee0bbd38d2594e709033338eae44ebf1738bcefe0a06185/charset_normalizer-3.4.6-cp311-cp311-win_amd64.whl (153 kB)
+Collecting altgraph (from pyinstaller->-r requirements.txt (line 29))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a9/ba/000a1996d4308bc65120167c21241a3b205464a2e0b58deda26ae8ac21d1/altgraph-0.17.5-py2.py3-none-any.whl (21 kB)
+Collecting pefile>=2022.5.30 (from pyinstaller->-r requirements.txt (line 29))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/54/16/12b82f791c7f50ddec566873d5bdd245baa1491bac11d15ffb98aecc8f8b/pefile-2024.8.26-py3-none-any.whl (74 kB)
+Collecting pyinstaller-hooks-contrib>=2026.0 (from pyinstaller->-r requirements.txt (line 29))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/88/f4/035fb8c06deff827f540a9a4ed9122c54e5376fca3e42eddf0c263730775/pyinstaller_hooks_contrib-2026.4-py3-none-any.whl (455 kB)
+Collecting pywin32-ctypes>=0.2.1 (from pyinstaller->-r requirements.txt (line 29))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/de/3d/8161f7711c017e01ac9f008dfddd9410dff3674334c233bde66e7ba65bbf/pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Collecting altair!=5.4.0,!=5.4.1,<7,>=4.0 (from streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/db/33/ef2f2409450ef6daa61459d5de5c08128e7d3edb773fefd0a324d1310238/altair-6.0.0-py3-none-any.whl (795 kB)
+Collecting blinker<2,>=1.5.0 (from streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/10/cb/f2ad4230dc2eb1a74edf38f1a38b9b52277f75bef262d8908e60d957e13c/blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Collecting cachetools<8,>=5.5 (from streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/06/f3/39cf3367b8107baa44f861dc802cbf16263c945b62d8265d36034fc07bea/cachetools-7.0.5-py3-none-any.whl (13 kB)
+Collecting gitpython!=3.1.19,<4,>=3.0.7 (from streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/6a/09/e21df6aef1e1ffc0c816f0522ddc3f6dcded766c3261813131c78a704470/gitpython-3.1.46-py3-none-any.whl (208 kB)
+Collecting pydeck<1,>=0.8.0b4 (from streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ab/4c/b888e6cf58bd9db9c93f40d1c6be8283ff49d88919231afe93a6bcf61626/pydeck-0.9.1-py2.py3-none-any.whl (6.9 MB)
+Collecting tenacity<10,>=8.1.0 (from streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/d7/c1/eb8f9debc45d3b7918a32ab756658a0904732f75e555402972246b0b8e71/tenacity-9.1.4-py3-none-any.whl (28 kB)
+Collecting toml<2,>=0.10.1 (from streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/44/6f/7120676b6d73228c96e17f1f794d8ab046fc910d781c8d151120c3f1569e/toml-0.10.2-py2.py3-none-any.whl (16 kB)
+Collecting tornado!=6.5.0,<7,>=6.0.3 (from streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2c/23/f6c6112a04d28eed765e374435fb1a9198f73e1ec4b4024184f21faeb1ad/tornado-6.5.5-cp39-abi3-win_amd64.whl (448 kB)
+Collecting jinja2 (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Collecting jsonschema>=3.0 (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Collecting narwhals>=1.27.1 (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/3f/c3/06490e98393dcb4d6ce2bf331a39335375c300afaef526897881fbeae6ab/narwhals-2.18.1-py3-none-any.whl (444 kB)
+Collecting colorama (from click>=7.0->uvicorn->-r requirements.txt (line 4))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Collecting gitdb<5,>=4.0.1 (from gitpython!=3.1.19,<4,>=3.0.7->streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a0/61/5c78b91c3143ed5c14207f463aecfc8f9dbb5092fb2869baf37c273b2705/gitdb-4.0.12-py3-none-any.whl (62 kB)
+Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c1/d4/59e74daffcb57a07668852eeeb6035af9f32cbfd7a1d2511f17d2fe6a738/smmap-5.0.3-py3-none-any.whl (24 kB)
+Collecting python-dateutil>=2.8.2 (from pandas->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Collecting tzdata (from pandas->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl (348 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp->-r requirements.txt (line 33))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0f/15/5bf3b99495fb160b63f95972b81750f18f7f4e02ad051373b669d17d44f2/aiohappyeyeballs-2.6.1-py3-none-any.whl (15 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp->-r requirements.txt (line 33))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/fb/76/641ae371508676492379f16e2fa48f4e2c11741bd63c48be4b12a6b09cba/aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Collecting attrs>=17.3.0 (from aiohttp->-r requirements.txt (line 33))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl (67 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp->-r requirements.txt (line 33))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/0a/f5/603d0d6a02cfd4c8f2a095a54672b3cf967ad688a60fb9faf04fc4887f65/frozenlist-1.8.0-cp311-cp311-win_amd64.whl (44 kB)
+Collecting multidict<7.0,>=4.5 (from aiohttp->-r requirements.txt (line 33))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/c9/68/f16a3a8ba6f7b6dc92a1f19669c0810bd2c43fc5a02da13b1cbf8e253845/multidict-6.7.1-cp311-cp311-win_amd64.whl (45 kB)
+Collecting propcache>=0.2.0 (from aiohttp->-r requirements.txt (line 33))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/f4/78/6cce448e2098e9f3bfc91bb877f06aa24b6ccace872e39c53b2f707c4648/propcache-0.4.1-cp311-cp311-win_amd64.whl (41 kB)
+Collecting yarl<2.0,>=1.17.0 (from aiohttp->-r requirements.txt (line 33))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/93/22/b85eca6fa2ad9491af48c973e4c8cf6b103a73dbb271fe3346949449fca0/yarl-1.23.0-cp311-cp311-win_amd64.whl (87 kB)
+Collecting omegaconf<2.4,>=2.2 (from hydra-core>=1.3.2->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e3/94/1843518e420fa3ed6919835845df698c7e27e183cb997394e4a670973a65/omegaconf-2.3.0-py3-none-any.whl (79 kB)
+Collecting antlr4-python3-runtime==4.9.* (from hydra-core>=1.3.2->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/3e/38/7859ff46355f76f8d19459005ca000b6e7012f2f1ca597746cbcd1fbfe5e/antlr4-python3-runtime-4.9.3.tar.gz (117 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting MarkupSafe>=2.0 (from jinja2->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit->-r requirements.txt (line 32))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/83/8a/4414c03d3f891739326e1783338e48fb49781cc915b2e0ee052aa490d586/markupsafe-3.0.3-cp311-cp311-win_amd64.whl (15 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Collecting referencing>=0.28.4 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit->-r requirements.txt (line 32))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl (26 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit->-r requirements.txt (line 32))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/fa/5b/e7b7aa136f28462b344e652ee010d4de26ee9fd16f1bfd5811f5153ccf89/rpds_py-0.30.0-cp311-cp311-win_amd64.whl (236 kB)
+Collecting pyrect (from pygetwindow>=0.0.5->pyautogui->-r requirements.txt (line 20))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/cb/04/2ba023d5f771b645f7be0c281cdacdcd939fe13d1deb331fc5ed1a6b3a98/PyRect-0.2.0.tar.gz (17 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting cffi>=1.0 (from soundfile>=0.12.1->funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/ae/8f/dc5531155e7070361eb1b7e4c1a9d896d0cb21c49f807a6c03fd63fc877e/cffi-2.0.0-cp311-cp311-win_amd64.whl (182 kB)
+Collecting pycparser (from cffi>=1.0->soundfile>=0.12.1->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0c/c3/44f3fbbfa403ea2a7c779186dc20772604442dde72947e7d01069cbe98e3/pycparser-3.0-py3-none-any.whl (48 kB)
+Collecting networkx>=2.5.1 (from torch>=1.13.0->peft->-r requirements.txt (line 14))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl (2.1 MB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->onnxruntime->-r requirements.txt (line 12))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl (536 kB)
+Collecting audioread>=2.1.9 (from librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7e/16/fbe8e1e185a45042f7cd3a282def5bb8d95bb69ab9e9ef6a5368aa17e426/audioread-3.1.0-py3-none-any.whl (23 kB)
+Collecting numba>=0.51.0 (from librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/53/ff/1371cbbe955be340a46093a10b61462437e0fadc7a63290473a0e584cb03/numba-0.65.0-cp311-cp311-win_amd64.whl (2.7 MB)
+     ---------------------------------------- 2.7/2.7 MB 2.7 MB/s  0:00:01
+Collecting joblib>=1.0 (from librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7b/91/984aca2ec129e2757d1e4e3c81c3fcda9d0f85b74670a094cc443d9ee949/joblib-1.5.3-py3-none-any.whl (309 kB)
+Collecting decorator>=4.3.0 (from librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4e/8c/f3147f5c4b73e7550fe5f9352eaa956ae838d5c51eb58e7a25b9f3e2643b/decorator-5.2.1-py3-none-any.whl (9.2 kB)
+Collecting pooch>=1.1 (from librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2a/2d/d4bf65e47cea8ff2c794a600c4fd1273a7902f268757c531e0ee9f18aa58/pooch-1.9.0-py3-none-any.whl (67 kB)
+Collecting soxr>=0.3.2 (from librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b5/a7/628479336206959463d08260bffed87905e7ba9e3bd83ca6b405a0736e94/soxr-1.0.0-cp311-cp311-win_amd64.whl (173 kB)
+Collecting lazy_loader>=0.1 (from librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/8a/a1/8d812e53a5da1687abb10445275d41a8b13adb781bbf7196ddbcf8d88505/lazy_loader-0.5-py3-none-any.whl (8.0 kB)
+Collecting msgpack>=1.0 (from librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/2a/79/309d0e637f6f37e83c711f547308b91af02b72d2326ddd860b966080ef29/msgpack-1.1.2-cp311-cp311-win_amd64.whl (71 kB)
+Collecting llvmlite<0.48,>=0.47.0dev0 (from numba>=0.51.0->librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/a2/50/59227d06bdc96e23322713c381af4e77420949d8cd8a042c79e0043096cc/llvmlite-0.47.0-cp311-cp311-win_amd64.whl (38.1 MB)
+     ---------------------------------------- 38.1/38.1 MB 3.4 MB/s  0:00:11
+Collecting platformdirs>=2.5.0 (from pooch>=1.1->librosa->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/63/d7/97f7e3a6abb67d8080dd406fd4df842c2be0efaf712d1c899c32a075027c/platformdirs-4.9.4-py3-none-any.whl (21 kB)
+Collecting threadpoolctl>=3.2.0 (from scikit-learn->sentence-transformers->-r requirements.txt (line 23))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+Collecting pyperclip (from mouseinfo->pyautogui->-r requirements.txt (line 20))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/df/80/fc9d01d5ed37ba4c42ca2b55b4339ae6e200b456be3a1aaddf4a9fa99b8c/pyperclip-1.11.0-py3-none-any.whl (11 kB)
+Collecting crcmod>=1.7 (from oss2->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/6b/b0/e595ce2a2527e169c3bcd6c33d2473c1918e0b7f6826a043ca1245dd4e5b/crcmod-1.7.tar.gz (89 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pycryptodome>=3.4.7 (from oss2->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/54/2f/e97a1b8294db0daaa87012c24a7bb714147c7ade7656973fd6c736b484ff/pycryptodome-3.23.0-cp37-abi3-win_amd64.whl (1.8 MB)
+Collecting aliyun-python-sdk-kms>=2.4.1 (from oss2->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/11/5c/0132193d7da2c735669a1ed103b142fd63c9455984d48c5a88a1a516efaa/aliyun_python_sdk_kms-2.16.5-py2.py3-none-any.whl (99 kB)
+Collecting aliyun-python-sdk-core>=2.13.12 (from oss2->funasr>=0.9.6->-r requirements.txt (line 9))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/3e/09/da9f58eb38b4fdb97ba6523274fbf445ef6a06be64b433693da8307b4bec/aliyun-python-sdk-core-2.16.0.tar.gz (449 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting jmespath<1.0.0,>=0.9.3 (from aliyun-python-sdk-core>=2.13.12->oss2->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/07/cb/5f001272b6faeb23c1c9e0acc04d48eaaf5c862c17709d20e3469c6e0139/jmespath-0.10.0-py2.py3-none-any.whl (24 kB)
+Collecting cryptography>=3.0.0 (from aliyun-python-sdk-core>=2.13.12->oss2->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c3/f8/c9bcbf0d3e6ad288b9d9aa0b1dee04b063d19e8c4f871855a03ab3a297ab/cryptography-46.0.6-cp311-abi3-win_amd64.whl (3.5 MB)
+Collecting shellingham>=1.3.0 (from typer->huggingface-hub<2.0,>=0.25.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e0/f9/0595336914c5619e5f28a1fb793285925a8cd4b432c9da0a987836c7f822/shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Collecting rich>=12.3.0 (from typer->huggingface-hub<2.0,>=0.25.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/14/25/b208c5683343959b670dc001595f2f3737e051da617f66c31f7c4fa93abc/rich-14.3.3-py3-none-any.whl (310 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=12.3.0->typer->huggingface-hub<2.0,>=0.25.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/94/54/e7d793b573f298e1c9013b8c4dade17d481164aa517d1d7148619c2cedbf/markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=12.3.0->typer->huggingface-hub<2.0,>=0.25.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f4/7e/a72dd26f3b0f4f2bf1dd8923c85f7ceb43172af56d63c7383eb62b332364/pygments-2.20.0-py3-none-any.whl (1.2 MB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12.3.0->typer->huggingface-hub<2.0,>=0.25.0->datasets->-r requirements.txt (line 13))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Collecting pynndescent>=0.5 (from umap-learn->funasr>=0.9.6->-r requirements.txt (line 9))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b2/e6/94145d714402fd5ade00b5661f2d0ab981219e07f7db9bfa16786cdb9c04/pynndescent-0.6.0-py3-none-any.whl (73 kB)
+Building wheels for collected packages: pyautogui, antlr4-python3-runtime, pygetwindow, pyscreeze, pytweening, jieba, mouseinfo, oss2, aliyun-python-sdk-core, crcmod, pyrect
+  Building wheel for pyautogui (pyproject.toml): started
+  Building wheel for pyautogui (pyproject.toml): finished with status 'done'
+  Created wheel for pyautogui: filename=pyautogui-0.9.54-py3-none-any.whl size=37707 sha256=1a86b04623f2599b3d32c843e3e539f973fc3587ea6de7539d050d28551dd2a7
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\6d\88\ce\324027bc0dce32576d9bae025e7be318d74a59c1e64f933847
+  Building wheel for antlr4-python3-runtime (pyproject.toml): started
+  Building wheel for antlr4-python3-runtime (pyproject.toml): finished with status 'done'
+  Created wheel for antlr4-python3-runtime: filename=antlr4_python3_runtime-4.9.3-py3-none-any.whl size=144614 sha256=48f6627b203030fd7b4dc736c15abf820bbe1f00b443381ee223f7d136f1710d
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\b7\1a\64\f0dc37c50c3c337e906abf4eb29393c3f72add010ab48881b5
+  Building wheel for pygetwindow (pyproject.toml): started
+  Building wheel for pygetwindow (pyproject.toml): finished with status 'done'
+  Created wheel for pygetwindow: filename=pygetwindow-0.0.9-py3-none-any.whl size=11134 sha256=f8c04d8193c0e63e025d87c4db04de4508f662ef8c55ad80dcaa521201e58f5d
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\a1\72\0d\3bbfb600c51bf3127e1ee128e174d6002dfc90145f5931ff9b
+  Building wheel for pyscreeze (pyproject.toml): started
+  Building wheel for pyscreeze (pyproject.toml): finished with status 'done'
+  Created wheel for pyscreeze: filename=pyscreeze-1.0.1-py3-none-any.whl size=14479 sha256=836f8ddb6deed4f3e4c1fdd05d1f96a1c0b0f4076765ba201194fae2db07a525
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\b2\9a\68\da96df167ae03941029fd7826312ddeeef6810140c7fa66ef8
+  Building wheel for pytweening (pyproject.toml): started
+  Building wheel for pytweening (pyproject.toml): finished with status 'done'
+  Created wheel for pytweening: filename=pytweening-1.2.0-py3-none-any.whl size=8134 sha256=1da3299bce1d3cf4caf86e3989ceadd488c8f774b25354894a98ef2b7ea9fee0
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\f2\c8\69\3ad32998652e13ca62bb8449f43ce2e56a2296fbf5f8ad397c
+  Building wheel for jieba (pyproject.toml): started
+  Building wheel for jieba (pyproject.toml): finished with status 'done'
+  Created wheel for jieba: filename=jieba-0.42.1-py3-none-any.whl size=19314527 sha256=af21d073b4fe330ce2d5fe8789dfc06b55e83aa05480148402005387457bd00e
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\37\08\79\ea7c0d2ca823affa13f89586a5a9eff8dd6ad589640396e1b5
+  Building wheel for mouseinfo (pyproject.toml): started
+  Building wheel for mouseinfo (pyproject.toml): finished with status 'done'
+  Created wheel for mouseinfo: filename=mouseinfo-0.1.3-py3-none-any.whl size=10966 sha256=5593f671376732a9700d769da4c96236a1f7ad3b44e6f308f7a6908221bc8f39
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\12\50\10\165d2a10474bdaa463aba1adb38aa56c95645d638ce43ce107
+  Building wheel for oss2 (pyproject.toml): started
+  Building wheel for oss2 (pyproject.toml): finished with status 'done'
+  Created wheel for oss2: filename=oss2-2.19.1-py3-none-any.whl size=124053 sha256=7325b26799b5fda170fc1752a93fc4df6c7c690c15a727bb1f0385d8e4f0eac3
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\7d\5d\8b\d7b4b43a92cedb7f177914e7d49bc0597ed82e4b9b2be28019
+  Building wheel for aliyun-python-sdk-core (pyproject.toml): started
+  Building wheel for aliyun-python-sdk-core (pyproject.toml): finished with status 'done'
+  Created wheel for aliyun-python-sdk-core: filename=aliyun_python_sdk_core-2.16.0-py3-none-any.whl size=535435 sha256=d3457e8293ce277c88d8f8ce101977953d8a5f1a42f62444ffb64e54cf1ff464
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\ac\9a\36\bbb9f6bc08abbbba068e1c06067b9e57e88f1da40a0f065b06
+  Building wheel for crcmod (pyproject.toml): started
+  Building wheel for crcmod (pyproject.toml): finished with status 'done'
+  Created wheel for crcmod: filename=crcmod-1.7-py3-none-any.whl size=18949 sha256=d47774519e1ac4689c844ccef0cb2b5b591a48d0098db459395da9be735b8e77
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\47\4c\3b\5666b51fd4c25aec36c428ecf7368ea0a90f1cfcc82d4bd0ba
+  Building wheel for pyrect (pyproject.toml): started
+  Building wheel for pyrect (pyproject.toml): finished with status 'done'
+  Created wheel for pyrect: filename=pyrect-0.2.0-py2.py3-none-any.whl size=11304 sha256=12dc590df42bbd45214651308c3995696e1be5204e374f208fcd7d86b2ec280b
+  Stored in directory: c:\users\lenovo\appdata\local\pip\cache\wheels\e2\7c\43\ddc42df65d138881515837870c4e9d19efcad79c284007bc58
+Successfully built pyautogui antlr4-python3-runtime pygetwindow pyscreeze pytweening jieba mouseinfo oss2 aliyun-python-sdk-core crcmod pyrect
+Installing collected packages: texttable, pytweening, pyrect, PyQt5-Qt5, pyperclip, mpmath, jieba, jamo, jaconv, flatbuffers, crcmod, brotli, antlr4-python3-runtime, altgraph, xxhash, websockets, watchdog, urllib3, tzdata, typing-extensions, tornado, toml, threadpoolctl, tenacity, sympy, sniffio, smmap, six, shellingham, sentencepiece, safetensors, rpds-py, regex, PyYAML, pywin32-ctypes, python-multipart, PyQt5-sip, pyppmd, pymsgbox, pygments, pygetwindow, pycryptodomex, pycryptodome, pycparser, pybcj, pyarrow, psutil, protobuf, propcache, platformdirs, pillow, pefile, packaging, numpy, networkx, narwhals, multivolumefile, multidict, msgpack, mouseinfo, mdurl, MarkupSafe, llvmlite, joblib, jmespath, jiter, inflate64, idna, hf-xet, h11, fsspec, frozenlist, filelock, editdistance, distro, dill, decorator, colorama, charset_normalizer, certifi, cachetools, blinker, backports.zstd, audioread, attrs, annotated-types, annotated-doc, aiohappyeyeballs, yarl, typing-inspection, tqdm, torch-complex, tensorboardX, soxr, scipy, requests, referencing, pytorch-wpe, python-dateutil, pyscreeze, PyQt5, pyinstaller-hooks-contrib, pydantic-core, py7zr, onnxruntime, omegaconf, numba, multiprocess, markdown-it-py, lazy_loader, kaldiio, jinja2, httpcore, gitdb, click, cffi, anyio, aiosignal, uvicorn, torch, starlette, soundfile, scikit-learn, rich, pyinstaller, pydeck, pydantic, pyautogui, pooch, pandas, modelscope, jsonschema-specifications, hydra-core, httpx, gitpython, cryptography, aiohttp, typer, pynndescent, openai, librosa, jsonschema, fastapi, aliyun-python-sdk-core, umap-learn, huggingface-hub, altair, aliyun-python-sdk-kms, tokenizers, streamlit, oss2, datasets, accelerate, transformers, funasr, sentence-transformers, peft
+ERROR: Could not install packages due to an OSError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'D:\\my-neuro-6.1.6\\.venv\\Lib\\site-packages\\mpmath\\functions\\functions.py'
+Check the permissions.
+
+
+[ERROR] python dependency installation failed.
+Press any key to continue . . . 

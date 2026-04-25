@@ -1,0 +1,11 @@
+WARNING: Package(s) not found: fastapi, streamlit
+Name: PyQt5
+Version: 5.15.11
+Summary: Python bindings for the Qt cross platform application toolkit
+Home-page: https://www.riverbankcomputing.com/software/pyqt/
+Author: 
+Author-email: Riverbank Computing Limited <info@riverbankcomputing.com>
+License: GPL v3
+Location: D:\my-neuro-6.1.6\.venv\Lib\site-packages
+Requires: PyQt5-Qt5, PyQt5-sip
+Required-by: 

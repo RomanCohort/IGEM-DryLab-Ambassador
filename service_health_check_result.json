@@ -1,0 +1,27 @@
+﻿[
+    {
+        "service":  "ASR",
+        "ok":  false,
+        "detail":  "远程服务器返回错误: (404) 未找到。"
+    },
+    {
+        "service":  "BERT",
+        "ok":  true,
+        "detail":  "{\"text\":\"??\",\"Vision\":\"å¦\",\"core memory\":\"å¦\"}"
+    },
+    {
+        "service":  "RAG",
+        "ok":  true,
+        "detail":  "{\"status\":\"healthy\",\"model_loaded\":true,\"knowledge_base_loaded\":true}"
+    },
+    {
+        "service":  "LIVE2D_MUSIC",
+        "ok":  false,
+        "detail":  "无法连接到远程服务器"
+    },
+    {
+        "service":  "LIVE2D_EMOTION",
+        "ok":  false,
+        "detail":  "无法连接到远程服务器"
+    }
+]

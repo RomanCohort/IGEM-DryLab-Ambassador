@@ -1,0 +1,120 @@
+﻿Downloading [model.pt]:  98%|############8| 1.03G/1.05G [03:25<00:03, 5.45MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############8| 1.03G/1.05G [03:25<00:02, 5.40MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############8| 1.03G/1.05G [03:25<00:02, 5.55MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############8| 1.04G/1.05G [03:25<00:02, 5.82MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############8| 1.04G/1.05G [03:25<00:02, 5.83MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############8| 1.04G/1.05G [03:26<00:01, 6.04MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############8| 1.04G/1.05G [03:26<00:01, 5.96MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############8| 1.04G/1.05G [03:26<00:01, 5.82MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############8| 1.04G/1.05G [03:26<00:01, 5.85MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############9| 1.04G/1.05G [03:26<00:01, 6.00MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############9| 1.04G/1.05G [03:26<00:01, 6.16MB/s]
+
+
+
+
+
+
+Downloading [model.pt]:  99%|############9| 1.04G/1.05G [03:27<00:00, 5.89MB/s]
+
+
+
+
+
+
+Downloading [model.pt]: 100%|############9| 1.04G/1.05G [03:27<00:00, 4.87MB/s]
+
+
+
+
+
+
+Downloading [model.pt]: 100%|############9| 1.04G/1.05G [03:27<00:00, 5.18MB/s]
+
+
+
+
+
+
+Downloading [model.pt]: 100%|############9| 1.05G/1.05G [03:27<00:00, 5.61MB/s]
+
+
+
+
+
+
+Downloading [model.pt]: 100%|############9| 1.05G/1.05G [03:27<00:00, 5.69MB/s]
+
+
+
+
+
+
+Downloading [model.pt]: 100%|############9| 1.05G/1.05G [03:28<00:00, 5.86MB/s]
+Downloading [model.pt]: 100%|#############| 1.05G/1.05G [03:28<00:00, 5.41MB/s]
+
+Processing 9 items: 100%|###################| 9.00/9.00 [03:28<00:00, 52.9s/it]
+Processing 9 items: 100%|###################| 9.00/9.00 [03:28<00:00, 23.1s/it]
+鏍囩偣绗﹀彿妯″瀷鍔犺浇瀹屾垚
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:1000 (Press CTRL+C to quit)

@@ -1,0 +1,10 @@
+Name: editdistance
+Version: 0.8.1
+Summary: Fast implementation of the edit distance (Levenshtein distance)
+Home-page: https://github.com/roy-ht/editdistance
+Author: 
+Author-email: Hiroyuki Tanaka <aflc0x@gmail.com>
+License: MIT
+Location: D:\my-neuro-6.1.6\.venv\Lib\site-packages
+Requires: 
+Required-by: 

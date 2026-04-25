@@ -1,0 +1,7 @@
+﻿
+FullName                                                           Length
+--------                                                           ------
+D:\my-neuro-6.1.6\full-hub\bert-hub\model.safetensors           471809312
+D:\my-neuro-6.1.6\full-hub\rag-hub\._____temp\pytorch_model.bin 372244480
+
+

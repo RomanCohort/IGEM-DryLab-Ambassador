@@ -1,0 +1,17 @@
+{
+  "cmd": [
+    "D:\\my-neuro-6.1.6\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "fastapi",
+    "-i",
+    "https://pypi.tuna.tsinghua.edu.cn/simple",
+    "--trusted-host",
+    "pypi.tuna.tsinghua.edu.cn"
+  ],
+  "status": "completed",
+  "returncode": 1,
+  "stdout_tail": "",
+  "stderr_tail": "D:\\my-neuro-6.1.6\\.venv\\Scripts\\python.exe: No module named pip\n"
+}

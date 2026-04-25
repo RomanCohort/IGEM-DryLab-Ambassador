@@ -1,0 +1,20 @@
+﻿INFO:     Started server process [19792]
+INFO:     Waiting for application startup.
+姝ｅ湪鍔犺浇妯″瀷...
+VAD妯″瀷鐩綍宸插瓨鍦紝璺宠繃涓嬭浇姝ラ
+姝ｅ湪浠庢湰鍦板姞杞絍AD妯″瀷...
+VAD妯″瀷鍔犺浇瀹屾垚
+姝ｅ湪鍔犺浇ASR妯″瀷...
+funasr version: 1.3.1.
+Check update of funasr, and it would cost few times. You may disable it by set `disable_update=True` in AutoModel
+You are using the latest version of funasr-1.3.1
+Downloading Model from https://www.modelscope.cn to directory: asr-hub\model\asr\models\iic\speech_paraformer-large-vad-punc_asr_nat-zh-cn-16k-common-vocab8404-pytorch
+ASR妯″瀷鍔犺浇瀹屾垚
+姝ｅ湪鍔犺浇鏍囩偣绗﹀彿妯″瀷...
+funasr version: 1.3.1.
+Check update of funasr, and it would cost few times. You may disable it by set `disable_update=True` in AutoModel
+You are using the latest version of funasr-1.3.1
+Downloading Model from https://www.modelscope.cn to directory: asr-hub\model\asr\models\iic\punc_ct-transformer_cn-en-common-vocab471067-large
+鏍囩偣绗﹀彿妯″瀷鍔犺浇瀹屾垚
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:1000 (Press CTRL+C to quit)

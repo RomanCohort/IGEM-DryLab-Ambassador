@@ -1,0 +1,4 @@
+﻿For variant 'global', will try loading 'C:\ProgramData\pip\pip.ini'
+For variant 'user', will try loading 'C:\Users\LENOVO\pip\pip.ini'
+For variant 'user', will try loading 'C:\Users\LENOVO\AppData\Roaming\pip\pip.ini'
+For variant 'site', will try loading 'D:\my-neuro-6.1.6\.venv\pip.ini'

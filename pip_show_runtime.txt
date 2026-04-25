@@ -1,0 +1,32 @@
+Name: fastapi
+Version: 0.135.2
+Summary: FastAPI framework, high performance, easy to learn, fast to code, ready for production
+Home-page: https://github.com/fastapi/fastapi
+Author: 
+Author-email: =?utf-8?q?Sebasti=C3=A1n_Ram=C3=ADrez?= <tiangolo@gmail.com>
+License-Expression: MIT
+Location: d:\my-neuro-6.1.6\.venv\Lib\site-packages
+Requires: annotated-doc, pydantic, starlette, typing-extensions, typing-inspection
+Required-by: 
+---
+Name: uvicorn
+Version: 0.42.0
+Summary: The lightning-fast ASGI server.
+Home-page: https://uvicorn.dev/
+Author: 
+Author-email: Tom Christie <tom@tomchristie.com>
+License-Expression: BSD-3-Clause
+Location: d:\my-neuro-6.1.6\.venv\Lib\site-packages
+Requires: click, h11
+Required-by: 
+---
+Name: python-multipart
+Version: 0.0.22
+Summary: A streaming multipart parser for Python
+Home-page: https://github.com/Kludex/python-multipart
+Author: 
+Author-email: Andrew Dunham <andrew@du.nham.ca>, Marcelo Trylesinski <marcelotryle@gmail.com>
+License-Expression: Apache-2.0
+Location: d:\my-neuro-6.1.6\.venv\Lib\site-packages
+Requires: 
+Required-by: 

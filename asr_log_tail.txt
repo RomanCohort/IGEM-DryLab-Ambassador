@@ -1,0 +1,80 @@
+﻿
+Downloading [snakers4_silero-vad_master/src/silero_vad/__pycache__/utils_vad.cp
+Downloading [snakers4_silero-vad_master/src/silero_vad/__pycache__/utils_vad.cp
+
+Processing 80 items:  94%|################8 | 75.0/80.0 [00:15<00:01, 4.53it/s]
+
+
+
+
+Downloading [snakers4_silero-vad_master/src/silero_vad/utils_vad.py]: 100%|#| 2
+Downloading [snakers4_silero-vad_master/src/silero_vad/utils_vad.py]: 100%|#| 2
+
+
+Downloading [snakers4_silero-vad_master/examples/rust-example/src/vad_iter.rs]:
+Downloading [snakers4_silero-vad_master/examples/rust-example/src/vad_iter.rs]:
+
+
+
+
+
+
+
+Downloading [snakers4_silero-vad_master/examples/csharp/VadDotNet.csproj]: 100%
+Downloading [snakers4_silero-vad_master/examples/csharp/VadDotNet.csproj]: 100%
+
+Processing 80 items:  98%|#################5| 78.0/80.0 [00:16<00:00, 6.34it/s]
+
+
+
+
+
+
+
+
+Downloading [snakers4_silero-vad_master/examples/cpp_libtorch/wav.h]: 100%|#| 7
+Downloading [snakers4_silero-vad_master/examples/cpp_libtorch/wav.h]: 100%|#| 7
+
+
+
+Downloading [snakers4_silero-vad_master/examples/cpp/wav.h]: 100%|#| 7.13k/7.13
+Downloading [snakers4_silero-vad_master/examples/cpp/wav.h]: 100%|#| 7.13k/7.13
+
+Processing 80 items: 100%|##################| 80.0/80.0 [00:16<00:00, 6.73it/s]
+Processing 80 items: 100%|##################| 80.0/80.0 [00:16<00:00, 4.92it/s]
+宸插皢asr vad涓嬭浇鍒癲:\my-neuro-6.1.6\full-hub\model\torch_hub
+姝ｅ湪浠庢湰鍦板姞杞絍AD妯″瀷...
+VAD妯″瀷鍔犺浇澶辫触: [Errno 2] No such file or directory: 'd:\\my-neuro-6.1.6\\full-hub\\asr-hub\\model\\torch_hub\\snakers4_silero-vad_master\\hubconf.py'
+ERROR:    Traceback (most recent call last):
+  File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\starlette\routing.py", line 638, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\fastapi\routing.py", line 241, in __aenter__
+    await self._router._startup()
+  File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\fastapi\routing.py", line 4884, in _startup
+    await handler()
+  File "d:\my-neuro-6.1.6\full-hub\asr_api.py", line 146, in startup_event
+    raise e
+  File "d:\my-neuro-6.1.6\full-hub\asr_api.py", line 131, in startup_event
+    model_state["vad_model"] = torch.hub.load(
+                               ~~~~~~~~~~~~~~^
+        repo_or_dir=local_vad_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        source='local'  # 娣诲姞杩欎竴琛岋紝寮哄埗鏈湴鍔犺浇妯″紡
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\torch\hub.py", line 669, in load
+    model = _load_local(repo_or_dir, model, *args, **kwargs)
+  File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\torch\hub.py", line 699, in _load_local
+    hub_module = _import_module(MODULE_HUBCONF, hubconf_path)
+  File "d:\my-neuro-6.1.6\.venv\Lib\site-packages\torch\hub.py", line 118, in _import_module
+    spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1022, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1159, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1217, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: 'd:\\my-neuro-6.1.6\\full-hub\\asr-hub\\model\\torch_hub\\snakers4_silero-vad_master\\hubconf.py'
+
+ERROR:    Application startup failed. Exiting.

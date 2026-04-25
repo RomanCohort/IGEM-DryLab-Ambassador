@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "d:\my-neuro-6.1.6\full-hub\asr_api.py", line 3, in <module>
+    from funasr import AutoModel
+ModuleNotFoundError: No module named 'funasr'
+请按任意键继续. . . 

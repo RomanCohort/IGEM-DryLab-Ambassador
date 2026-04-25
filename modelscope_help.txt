@@ -1,0 +1,1 @@
+d:\my-neuro-6.1.6\.venv\Scripts\python.exe: No module named modelscope.__main__; 'modelscope' is a package and cannot be directly executed

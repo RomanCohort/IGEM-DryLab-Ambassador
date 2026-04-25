@@ -1,0 +1,2 @@
+WARNING: Ignoring invalid distribution ~ip (D:\my-neuro-6.1.6\.venv\Lib\site-packages)
+WARNING: Package(s) not found: fastapi
